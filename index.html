@@ -4,24 +4,304 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jose Tellez | Computer Science ePortfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+
+        nav {
+            background-color: #243f68;
+            text-align: center;
+            padding: 14px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #172b4d;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #dce3ed;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #243f68;
+            margin: 20px 0 8px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .project {
+            border-left: 4px solid #365f91;
+            padding-left: 18px;
+            margin-top: 22px;
+        }
+
+        footer {
+            background-color: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Jose Tellez</h1>
-    <h2>Computer Science ePortfolio</h2>
 
-    <p>
-        Welcome to my computer science ePortfolio.
-        I am currently completing my Bachelor of Science
-        in Computer Science at Southern New Hampshire University.
-    </p>
+    <header>
+        <h1>Jose Tellez</h1>
+        <p>Computer Science ePortfolio</p>
+        <p>Southern New Hampshire University</p>
+    </header>
 
-    <h3>About Me</h3>
-    <p>
-        My academic interests include software development,
-        databases, and cybersecurity.
-    </p>
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#self-assessment">Self-Assessment</a>
+        <a href="#projects">Projects</a>
+        <a href="#code-review">Code Review</a>
+    </nav>
 
-    <h3>Projects</h3>
-    <p>My completed coursework and enhanced projects will be added here.</p>
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Welcome to my computer science ePortfolio. I am completing
+                my Bachelor of Science in Computer Science at Southern
+                New Hampshire University.
+            </p>
+            <p>
+                My interests include software development, databases,
+                and cybersecurity. This portfolio highlights some of
+                the projects I completed during my degree and the
+                improvements I made to them.
+            </p>
+        </section>
+
+        <section id="self-assessment">
+            <h2>Professional Self-Assessment</h2>
+
+            <h3>Professional Background and Skills</h3>
+
+            <p>
+                During my time at Southern New Hampshire University,
+                I have learned a lot about computer science. I have
+                gained experience with programming, solving problems,
+                working with databases, and building software. Since
+                I completed my classes on my own, I had to learn how
+                to manage my time, work through problems, and find
+                answers when I got stuck. I also learned that writing
+                code is only one part of making a program. It is just
+                as important to test it, find mistakes, and fix them.
+            </p>
+
+            <p>
+                My classes have given me experience with different
+                parts of computer science, such as programming,
+                algorithms, data structures, and databases. I have
+                learned that making software involves more than
+                getting a program to work. Developers also need to
+                think about security, how well a program runs, and
+                how easy it is for people to use. These are things
+                I have become more aware of as I worked on my
+                school projects.
+            </p>
+
+            <p>
+                My job in banking operations has also helped me build
+                skills that I can use in a technology career. I use
+                Cherwell to manage requests and help branch employees
+                with different work-related needs. This job has taught
+                me to pay attention to details, communicate clearly,
+                and understand how changes can affect other people.
+                Even though my job is not in IT, I have gained
+                experience solving problems and working with
+                business processes.
+            </p>
+
+            <p>
+                After finishing my degree, I would like to work in
+                cybersecurity or another area of technology where
+                I can keep learning. I am interested in learning
+                how computer systems work, finding security problems,
+                and protecting information. I have also started
+                studying for the CompTIA A+ certification to improve
+                my technical skills. I know I still have a lot to
+                learn, but I believe my degree has given me a good
+                starting point for a career in technology.
+            </p>
+
+            <h3>ePortfolio Overview</h3>
+
+            <p>
+                The projects I chose for my ePortfolio show some of
+                the skills I have learned during my Computer Science
+                program. They cover three areas: software development,
+                algorithms and data structures, and databases.
+            </p>
+
+            <p>
+                My first project is Travlr Getaways from CS-465.
+                This project gave me experience building and improving
+                a full-stack application. I added checks for user
+                input, improved error handling, and protected
+                administrator pages so that only logged-in users
+                could access them. These changes helped make the
+                application safer and more reliable.
+            </p>
+
+            <p>
+                My second project is the Course Planner from CS-300.
+                This project focused on algorithms and data structures.
+                I improved the program by using an unordered map to
+                find courses faster and an unordered set to check
+                course requirements. I also made changes so the
+                program could better handle incorrect menu choices.
+                This project helped me understand how different
+                data structures can make a program work better.
+            </p>
+
+            <p>
+                My third project is another improvement to Travlr
+                Getaways, but this one focuses on databases. I added
+                a feature that uses MongoDB to calculate trip
+                information, such as the total number of trips and
+                the average price. I also created a dashboard where
+                administrators can view this information. This
+                project gave me more experience working with
+                databases and showing information in a way that
+                is easy to understand.
+            </p>
+
+            <p>
+                Overall, these projects show how much I have learned
+                during my degree. They show that I can solve problems,
+                improve existing programs, and use different tools
+                to build better software. They have also taught me
+                why testing and security are important when creating
+                applications. I plan to keep improving these skills
+                as I work toward a career in technology.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+
+            <div class="project">
+                <h3>Software Design and Engineering</h3>
+                <p><strong>Project:</strong> Travlr Getaways</p>
+                <p>
+                    Improvements to a full-stack travel application,
+                    including input checks, error handling, and
+                    administrator access protection.
+                </p>
+                <p><em>Original and enhanced project files and narrative will be added here.</em></p>
+            </div>
+
+            <div class="project">
+                <h3>Algorithms and Data Structures</h3>
+                <p><strong>Project:</strong> Course Planner</p>
+                <p>
+                    Improvements to a C++ course planner using
+                    data structures to organize courses and
+                    check prerequisites.
+                </p>
+                <p><em>Original and enhanced project files and narrative will be added here.</em></p>
+            </div>
+
+            <div class="project">
+                <h3>Databases</h3>
+                <p><strong>Project:</strong> Travlr Getaways Database Enhancement</p>
+                <p>
+                    A database statistics feature and administrator
+                    dashboard using MongoDB and Angular.
+                </p>
+                <p><em>Original and enhanced project files and narrative will be added here.</em></p>
+            </div>
+        </section>
+
+        <section id="code-review">
+            <h2>Code Review</h2>
+            <p>
+                This section contains my code review video from
+                Milestone One. The video explains my original
+                projects, the improvements I planned, and the
+                changes I made throughout the capstone.
+            </p>
+
+            <p>
+                <strong>Code Review Video:</strong>
+                <a href="videolink" target="_blank">
+                    Watch My Code Review
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Jose Tellez | Computer Science ePortfolio</p>
+        <p>Southern New Hampshire University</p>
+    </footer>
+
 </body>
 </html>
