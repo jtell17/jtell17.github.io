@@ -1,0 +1,144 @@
+<div class="container mt-4">
+  <h1>Edit Trip</h1>
+
+  <form
+    *ngIf="editForm"
+    [formGroup]="editForm"
+    (ngSubmit)="onSubmit()"
+    novalidate
+  >
+    <div class="mb-3">
+      <label for="code" class="form-label">Trip Code</label>
+      <input
+        id="code"
+        type="text"
+        class="form-control"
+        formControlName="code"
+        [class.is-invalid]="submitted && f['code'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['code'].invalid">
+        Please enter a valid trip code.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="name" class="form-label">Trip Name</label>
+      <input
+        id="name"
+        type="text"
+        class="form-control"
+        formControlName="name"
+        [class.is-invalid]="submitted && f['name'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['name'].invalid">
+        Please enter a trip name.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="length" class="form-label">Trip Length</label>
+      <input
+        id="length"
+        type="text"
+        class="form-control"
+        formControlName="length"
+        [class.is-invalid]="submitted && f['length'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['length'].invalid">
+        Please enter a trip length.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="start" class="form-label">Start Date</label>
+      <input
+        id="start"
+        type="text"
+        class="form-control"
+        formControlName="start"
+        [class.is-invalid]="submitted && f['start'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['start'].invalid">
+        Please enter a start date.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="resort" class="form-label">Resort</label>
+      <input
+        id="resort"
+        type="text"
+        class="form-control"
+        formControlName="resort"
+        [class.is-invalid]="submitted && f['resort'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['resort'].invalid">
+        Please enter a resort name.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="perPerson" class="form-label">Price Per Person</label>
+      <input
+        id="perPerson"
+        type="number"
+        min="0.01"
+        step="0.01"
+        class="form-control"
+        formControlName="perPerson"
+        [class.is-invalid]="submitted && f['perPerson'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['perPerson'].invalid">
+        Please enter a price greater than zero.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="image" class="form-label">Image</label>
+      <input
+        id="image"
+        type="text"
+        class="form-control"
+        formControlName="image"
+        [class.is-invalid]="submitted && f['image'].invalid"
+      >
+      <div class="invalid-feedback" *ngIf="submitted && f['image'].invalid">
+        Please enter an image filename.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="description" class="form-label">Description</label>
+      <textarea
+        id="description"
+        class="form-control"
+        rows="4"
+        formControlName="description"
+        [class.is-invalid]="submitted && f['description'].invalid"
+      ></textarea>
+      <div class="invalid-feedback" *ngIf="submitted && f['description'].invalid">
+        Please enter a description.
+      </div>
+    </div>
+
+    <div class="alert alert-danger" *ngIf="errorMessage">
+      {{ errorMessage }}
+    </div>
+
+    <button
+      type="submit"
+      class="btn btn-primary"
+      [disabled]="isSaving"
+    >
+      {{ isSaving ? 'Saving...' : 'Save Changes' }}
+    </button>
+
+    <button
+      type="button"
+      class="btn btn-secondary ms-2"
+      routerLink="/"
+    >
+      Cancel
+    </button>
+  </form>
+</div>

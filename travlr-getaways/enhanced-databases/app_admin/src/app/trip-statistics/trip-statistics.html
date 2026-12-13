@@ -1,0 +1,57 @@
+<div class="container mt-4">
+  <h2 class="mb-4">Trip Database Statistics</h2>
+
+  <div *ngIf="isLoading" class="alert alert-info">
+    Loading statistics...
+  </div>
+
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="statistics && !isLoading">
+
+    <div class="row mb-4">
+      <div class="col-md-6 mb-3">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Total Trips</h5>
+            <h2>{{ statistics.totalTrips }}</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Average Price Per Person</h5>
+            <h2>{{ statistics.averagePrice | currency:'USD' }}</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title mb-3">Trips by Length</h5>
+
+        <table class="table table-striped">
+          <thead>
+            <tr>
+              <th>Trip Length</th>
+              <th>Number of Trips</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr *ngFor="let trip of statistics.tripsByLength">
+              <td>{{ trip._id }}</td>
+              <td>{{ trip.count }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>

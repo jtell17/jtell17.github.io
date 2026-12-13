@@ -1,0 +1,18 @@
+.card {
+    border: none;
+    border-radius: 8px;
+}
+
+.card-title {
+    color: #555;
+    font-weight: 600;
+}
+
+.card h2 {
+    color: #245580;
+    font-weight: 700;
+}
+
+.table th {
+    background-color: #f5f5f5;
+}
